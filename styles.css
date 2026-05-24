@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Pixelify Sans", sans-serif;
+  background: transparent;
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+.calender-widget {
+  background-image: url(images/outer-frame.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 232px;
+  width: 214px;
+  gap: 8px;
+}
+
+.title {
+  background-image: url(images/inner-top-frame.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 39px;
+  width: 178px;
+  
+}
+
+.top-text {
+  color: rgb(255, 255, 255);
+  font-size: 19px;
+  white-space: nowrap;
+  margin-bottom: 4px;
+}
+
+.calender {
+  background-image: url(images/inner-bottom-frame.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height:163px;
+  width: 178px;
+  gap: 0;
+}
+
+#month {
+  color: rgb(250, 250, 250);
+  font-size: 2rem;
+  white-space: nowrap;
+  text-align: center;
+  line-height: 1;
+  margin-top: 15px;
+  font-weight: 700;
+  -webkit-text-stroke: 1px rgb(223, 155, 226);
+}
+
+#day {
+  color: rgb(250, 250, 250);
+  font-size: 8rem;
+  text-align: center;
+  white-space: nowrap;
+  line-height: 1;
+  margin-bottom: 15px;
+  -webkit-text-stroke: 2px rgb(223, 155, 226);
+
+}
+
+
